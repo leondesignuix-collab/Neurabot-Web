@@ -71,6 +71,13 @@
     scroll-padding-block-start: 4.5rem;
   }
 
+  /* Compensate 125% desktop display scaling (1.25dppx) so UI stays proportional to 100% without breaking 200% zoom */
+  @media (min-width: 1024px) and (min-resolution: 1.2dppx) and (max-resolution: 1.45dppx) {
+    html {
+      font-size: 87.5%;
+    }
+  }
+
   body {
     background: var(--color-surface-page);
     color: var(--color-text-primary);

@@ -685,10 +685,10 @@ export default function Platform({ onBack }: { onBack: () => void }) {
           Skip to main content
         </a>
 
-        {/* Desktop Sidebar (fixed height, never scrolls with right pane; collapses to 76px icon rail) */}
+        {/* Desktop Sidebar (fixed height, never scrolls with right pane; collapses to 4.5rem icon rail) */}
         <motion.aside
           initial={false}
-          animate={{ width: sidebarOpen ? 256 : 76 }}
+          animate={{ width: sidebarOpen ? '15rem' : '4.5rem' }}
           transition={indicatorSpring}
           className="hidden h-full shrink-0 overflow-hidden bg-platform-brand lg:block"
         >

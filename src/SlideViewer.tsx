@@ -1349,7 +1349,7 @@ export default function SlideViewer({ slide, onBack }: { slide: SlideInfo; onBac
           aria-label="Slide inspector panel"
           className={`${
             mobilePanelOpen ? 'flex h-[52dvh]' : 'hidden'
-          } w-full shrink-0 flex-col border-t lg:flex lg:h-full lg:w-[356px] lg:border-l lg:border-t-0 ${t.panel}`}
+          } w-full shrink-0 flex-col border-t lg:flex lg:h-full lg:w-[21rem] lg:border-l lg:border-t-0 ${t.panel}`}
         >
           {/* Tabs */}
           <div role="tablist" aria-label="Inspector sections" className={`grid grid-cols-3 border-b p-1 ${t.panelBorder} ${t.tabsBg}`}>

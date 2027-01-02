@@ -11,7 +11,7 @@ import {
 } from 'framer-motion'
 import Platform from './Platform'
 
-const shell = 'mx-auto w-[calc(100%-32px)] max-w-[1280px] sm:w-[calc(100%-64px)] lg:w-[89%]'
+const shell = 'mx-auto w-[calc(100%-2rem)] max-w-[80rem] sm:w-[calc(100%-4rem)] lg:w-[89%]'
 const title = 'font-semi text-[clamp(2rem,4vw,3rem)] leading-[1.12] tracking-[-0.038em]'
 const pill = 'group inline-flex w-fit min-h-11 cursor-pointer items-center justify-center gap-3 rounded-full bg-brand-strong px-5 py-2 font-medium-face text-sm leading-[1.43] text-white transition-colors duration-150 ease-out hover:bg-brand-hover'
 const cardHover = 'transition-[border-color,box-shadow] duration-150 ease-out hover:border-[#b7c7e8] hover:shadow-[0_8px_20px_rgba(9,13,24,0.06)]'
@@ -293,7 +293,7 @@ function Consultation({ topic, setTopic }: { topic: string; setTopic: (topic: st
       initial="hidden"
       whileInView="visible"
       viewport={viewportOnce}
-      className={`${shell} relative isolate grid scroll-mt-6 overflow-hidden rounded-[14px] bg-surface-section lg:min-h-[833px] lg:grid-cols-[59.6%_40.4%] lg:before:absolute lg:before:inset-x-0 lg:before:top-0 lg:before:-z-10 lg:before:h-[223px] lg:before:bg-brand-strong`}
+      className={`${shell} relative isolate grid scroll-mt-6 overflow-hidden rounded-[0.875rem] bg-surface-section lg:min-h-[48rem] lg:grid-cols-[59.6%_40.4%] lg:before:absolute lg:before:inset-x-0 lg:before:top-0 lg:before:-z-10 lg:before:h-[13.5rem] lg:before:bg-brand-strong`}
     >
       <div className="min-w-0">
         <div data-surface="brand" className="bg-brand-strong px-6 py-8 text-white sm:px-10 lg:min-h-[223px] lg:bg-transparent lg:px-12 lg:pb-5 lg:pt-[47px]">
@@ -496,7 +496,7 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <ScrollProgress />
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-lg focus:bg-brand-strong focus:px-4 focus:font-medium-face focus:text-sm focus:text-white">Lewati ke konten utama</a>
-      <header id="beranda" className={`${shell} relative z-20 mb-[50px] mt-5 flex min-h-[70px] flex-wrap items-center justify-between gap-x-4 rounded-[20px] bg-white px-4 lg:px-[18px]`} onKeyDown={(event) => {
+      <header id="beranda" className={`${shell} relative z-20 mb-8 mt-4 flex min-h-[4.25rem] flex-wrap items-center justify-between gap-x-4 rounded-[1.25rem] bg-white px-4 lg:mb-11 lg:px-[1.125rem]`} onKeyDown={(event) => {
         if (event.key !== 'Escape') return
         if (solutions) { setSolutions(false); solutionButton.current?.focus() }
         else if (menu) { closeMenus(); navButton.current?.focus() }
@@ -540,13 +540,13 @@ export default function App() {
         </div>
       </header>
       <main id="main-content" tabIndex={-1} className="focus:outline-none">
-        <section ref={heroRef} aria-labelledby="hero-title" className={`${shell} grid items-start gap-8 lg:min-h-[525px] lg:grid-cols-2 lg:gap-4`}>
-          <motion.div variants={heroContainer} initial="hidden" animate="visible" className="min-w-0 lg:pt-7">
+        <section ref={heroRef} aria-labelledby="hero-title" className={`${shell} grid items-start gap-8 lg:min-h-[30rem] lg:grid-cols-2 lg:gap-4`}>
+          <motion.div variants={heroContainer} initial="hidden" animate="visible" className="min-w-0 lg:pt-5">
             <motion.div variants={heroItem}>
               <span className="inline-flex min-h-8 items-center rounded-md border border-[#dce6ff] bg-surface-tint px-3.5 font-mono-face text-xs leading-[1.5] tracking-[0.04em] text-brand">PLATFORM LABORATORIUM DIGITAL</span>
-              <h1 id="hero-title" className="mt-6 font-semi text-[clamp(2.4375rem,5vw,4rem)] leading-[1.03125] tracking-[-0.038em]">Membangun<br />Laboratorium<br /><span className="text-brand">Masa Depan</span></h1>
+              <h1 id="hero-title" className="mt-5 font-semi text-[clamp(2.25rem,4.5vw,3.75rem)] leading-[1.04] tracking-[-0.038em]">Membangun<br />Laboratorium<br /><span className="text-brand">Masa Depan</span></h1>
             </motion.div>
-            <motion.p variants={heroItem} className="mt-5 max-w-[500px] text-[1.1875rem] leading-[1.58] text-text-secondary">{heroCopy}</motion.p>
+            <motion.p variants={heroItem} className="mt-4 max-w-[31rem] text-[1.125rem] leading-[1.58] text-text-secondary">{heroCopy}</motion.p>
             <motion.div variants={heroItem} className="mt-7 flex flex-wrap items-center gap-x-[23px] gap-y-3">
               <motion.button type="button" whileTap={{ scale: 0.96 }} transition={{ duration: 0.15, ease: 'easeOut' }} className={`${pill} min-w-[143px]`} onClick={openDownload}>Unduh Panduan <Arrow /></motion.button>
               <motion.button type="button" whileTap={{ scale: 0.96 }} transition={{ duration: 0.15, ease: 'easeOut' }} className="group inline-flex min-h-11 min-w-[160px] cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-strong px-4 font-medium-face text-sm text-brand transition-colors duration-150 ease-out hover:bg-surface-tint" onClick={openPlatform}>Masuk Platform <span aria-hidden="true" className="text-[0.9375rem] motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-0.5">→</span></motion.button>
@@ -650,7 +650,7 @@ export default function App() {
                 variants={gridItem}
                 whileHover={{ y: -3 }}
                 transition={cardSpring}
-                className={`flex min-w-0 flex-col rounded-xl border border-border-subtle bg-white p-[19px] lg:min-h-[599px] ${cardHover}`}
+                className={`flex min-w-0 flex-col rounded-xl border border-border-subtle bg-white p-[1.125rem] lg:min-h-[34rem] ${cardHover}`}
               >
                 <div className="relative aspect-[367/201] overflow-hidden rounded-lg bg-surface-tint">
                   <div className={`absolute inset-0 ${index < 2 ? 'mask-no-repeat mask-size-[100%_100%]' : ''}`} style={index < 2 ? { maskImage: `url(${asset('1738a25823b12413.svg')})` } : undefined}>
@@ -712,7 +712,7 @@ export default function App() {
       </main>
       <footer>
         <div data-surface="brand" className="bg-brand text-white">
-          <div className={`${shell} grid gap-8 py-14 lg:min-h-[769px] lg:grid-cols-2 lg:items-start lg:gap-0 lg:py-[60px]`}>
+          <div className={`${shell} grid gap-8 py-12 lg:min-h-[42rem] lg:grid-cols-2 lg:items-start lg:gap-0 lg:py-14`}>
             <div>
               <h2 className="font-semi text-[1.3125rem] leading-[1.33] tracking-[-0.02em]">Produk Kami</h2>
               <div className="mt-2 grid justify-items-start">{footerProducts.map(([label, href]) => <a key={label} href={href} className="flex min-h-11 items-center text-sm leading-[1.5] text-[#ccd8ef] hover:underline">{label}</a>)}</div>
